@@ -35,4 +35,5 @@ def jogoArcana():
         print("\nVocê perdeu! Terminou com poucas cartas.")
     colecao.clear()
     print(f"\nFim da noite. Coleção: {colecao}")
+    
 jogoArcana()
